@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "title": "Junior Front-End Developer",
+    "company": "TechStart Inc.",
+    "location": "New York, NY",
+    "type": "Full-time",
+    "salary": "$60,000 - $75,000 / year",
+    "description": "We are looking for a motivated Junior Front-End Developer to join our engineering team. You will work closely with designers and senior developers to build responsive web interfaces using HTML, CSS, React, and Tailwind CSS. This is a great role for someone looking to grow their skills in a fast-paced environment.",
+    "requirements": [
+      "Basic understanding of HTML5, CSS3, and JavaScript (ES6+)",
+      "Experience with React.js (classroom projects or personal portfolio)",
+      "Familiarity with Git and GitHub",
+      "Good communication skills and eagerness to learn new tech stack"
+    ],
+    "posted": "2 days ago"
+  },
+  {
+    "id": "2",
+    "title": "Social Media Marketing Intern",
+    "company": "Growth Agency",
+    "location": "Remote",
+    "type": "Internship",
+    "salary": "$20 - $25 / hour",
+    "description": "Growth Agency is looking for a creative Social Media Marketing Intern. You will help manage our clients' social media accounts, draft engaging content, track campaign analytics, and research trending topics. This internship is remote and offers school credit or hourly pay.",
+    "requirements": [
+      "Currently enrolled in or recently graduated with a degree in Marketing, Communications, or related field",
+      "Active on major platforms (Instagram, TikTok, LinkedIn, Twitter)",
+      "Basic graphic design skills (Canva or Photoshop is a plus)",
+      "Strong writing and editing skills in English"
+    ],
+    "posted": "5 days ago"
+  },
+  {
+    "id": "3",
+    "title": "Junior Web Designer",
+    "company": "Pixel Studio",
+    "location": "San Francisco, CA",
+    "type": "Full-time",
+    "salary": "$55,000 - $68,000 / year",
+    "description": "Pixel Studio is seeking a Junior Web Designer to create beautiful, user-friendly layouts for local businesses. You will work on wireframes, UI mockups, and convert design layouts into simple frontend pages. You will cooperate with developers to make sure designs are implemented correctly.",
+    "requirements": [
+      "Strong portfolio demonstrating web layout designs",
+      "Proficient with design tools like Figma or Adobe XD",
+      "Basic understanding of Tailwind CSS or Bootstrap is preferred",
+      "Attention to detail and eye for typography and spacing"
+    ],
+    "posted": "1 week ago"
+  },
+  {
+    "id": "4",
+    "title": "Customer Support Specialist",
+    "company": "ShopEase Co.",
+    "location": "Austin, TX",
+    "type": "Part-time",
+    "salary": "$18 - $22 / hour",
+    "description": "ShopEase Co. is looking for a friendly and patient Customer Support Specialist. You will answer customer inquiries via email, chat, and phone. You will help resolve billing questions, product issues, and general support questions to ensure high customer satisfaction.",
+    "requirements": [
+      "High school diploma or equivalent (college students welcome)",
+      "Excellent written and verbal communication skills",
+      "Patient and empathetic personality with problem-solving attitude",
+      "Ability to multitask and navigate multiple browser tabs quickly"
+    ],
+    "posted": "3 days ago"
+  },
+  {
+    "id": "5",
+    "title": "Junior React Developer",
+    "company": "AppCraft Solutions",
+    "location": "Chicago, IL",
+    "type": "Full-time",
+    "salary": "$65,000 - $80,000 / year",
+    "description": "AppCraft Solutions builds customized web portals for logistics companies. We need a Junior React Developer to help us add new features to existing client dashboards. You will work on forms, charts, and API integrations under the mentorship of our lead architect.",
+    "requirements": [
+      "Solid knowledge of JavaScript, React hooks, and state management",
+      "Experience fetching data from REST APIs",
+      "Familiarity with CSS frameworks (Tailwind, Bootstrap)",
+      "Ability to read and debug existing codebases"
+    ],
+    "posted": "Just now"
+  },
+  {
+    "id": "6",
+    "title": "Office Administrative Assistant",
+    "company": "Apex Consulting",
+    "location": "Chicago, IL",
+    "type": "Part-time",
+    "salary": "$17 - $20 / hour",
+    "description": "Apex Consulting is looking for a Part-time Office Assistant to handle day-to-day administrative tasks. You will welcome clients, manage physical and digital files, organize meeting rooms, schedule appointments, and coordinate office supplies.",
+    "requirements": [
+      "Familiarity with Microsoft Office (Word, Excel) or Google Docs",
+      "Reliable, punctual, and highly organized",
+      "Friendly professional demeanor",
+      "Strong multitasking ability"
+    ],
+    "posted": "4 days ago"
+  },
+  {
+    "id": "7",
+    "title": "Technical Content Writer",
+    "company": "DevDoc Media",
+    "location": "Remote",
+    "type": "Part-time",
+    "salary": "$30 - $45 / article",
+    "description": "Do you love writing about technology? DevDoc Media is looking for freelance/part-time technical writers to create beginner-friendly programming tutorials, product comparisons, and framework reviews. You will choose your own topics and work at your own pace.",
+    "requirements": [
+      "Familiarity with web development concepts (HTML, JavaScript, APIs)",
+      "Ability to explain complex technical concepts in simple words",
+      "Previous writing portfolio (blogs, medium posts, docs) is a plus",
+      "Good time management skills to meet deadlines"
+    ],
+    "posted": "1 week ago"
+  },
+  {
+    "id": "8",
+    "title": "Junior Full Stack Developer",
+    "company": "SaaS Factory",
+    "location": "Boston, MA",
+    "type": "Full-time",
+    "salary": "$70,000 - $85,000 / year",
+    "description": "SaaS Factory is a growing startup building developer tools. We are hiring a Junior Full Stack Developer who wants to work across the entire stack. You will write React components on the frontend and Node.js/Express controllers on the backend.",
+    "requirements": [
+      "Experience with Node.js and Express",
+      "Comfortable with SQL or NoSQL database basics",
+      "Good understanding of modern JavaScript/React",
+      "Basic understanding of RESTful routing and API design"
+    ],
+    "posted": "6 days ago"
+  }
+]
